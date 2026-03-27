@@ -1,3 +1,10 @@
+/*
+ * Copyright (c) 2026
+ *
+ * Licensed under the MIT License.
+ * See LICENSE file in the project root for full license information.
+ */
+
 // sha256_core.v — Iterative SHA-256 compression engine
 //
 // Computes:  hash_out = iv_in + compress(iv_in, W[0..15])

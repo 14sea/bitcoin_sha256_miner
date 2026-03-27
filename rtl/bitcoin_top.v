@@ -1,3 +1,10 @@
+/*
+ * Copyright (c) 2026
+ *
+ * Licensed under the MIT License.
+ * See LICENSE file in the project root for full license information.
+ */
+
 // bitcoin_top.v — Top-level for Bitcoin Miner Demo
 // Ports identical to tpu_top.v (same AX301 pin assignments).
 

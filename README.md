@@ -52,4 +52,6 @@ python3 host_miner.py --genesis --verify --port /dev/ttyUSB0
 ## Notes
 
 - Keep generated Quartus outputs and reports out of git (see `.gitignore`).
-- Recommend publishing prebuilt `.rbf` files via GitHub Releases, not source tree.
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.

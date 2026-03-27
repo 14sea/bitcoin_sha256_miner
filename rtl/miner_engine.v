@@ -1,3 +1,10 @@
+/*
+ * Copyright (c) 2026
+ *
+ * Licensed under the MIT License.
+ * See LICENSE file in the project root for full license information.
+ */
+
 // miner_engine.v — UART FSM + SHA256d orchestration
 //
 // CMD 0x01 HASH_ONCE:

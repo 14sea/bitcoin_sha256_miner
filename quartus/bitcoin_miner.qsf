@@ -1,0 +1,41 @@
+# Quartus Settings for Bitcoin Miner Demo — AX301 (EP4CE6F17C8)
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY bitcoin_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 21.1
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "2026-03-23"
+set_global_assignment -name LAST_QUARTUS_VERSION "21.1.0 Lite Edition"
+
+# RTL source files
+set_global_assignment -name VERILOG_FILE ../rtl/bitcoin_top.v
+set_global_assignment -name VERILOG_FILE ../rtl/sha256_core.v
+set_global_assignment -name VERILOG_FILE ../rtl/miner_engine.v
+set_global_assignment -name VERILOG_FILE ../rtl/uart_rx.v
+set_global_assignment -name VERILOG_FILE ../rtl/uart_tx.v
+
+# Clock constraint
+set_global_assignment -name SDC_FILE bitcoin_miner.sdc
+
+# Pin assignments (AX301 board — identical to tpu_demo.qsf)
+set_location_assignment PIN_E1  -to CLOCK
+set_location_assignment PIN_E15 -to RESET
+set_location_assignment PIN_M2  -to RXD
+set_location_assignment PIN_G1  -to TXD
+set_location_assignment PIN_G15 -to LED[0]
+set_location_assignment PIN_F16 -to LED[1]
+set_location_assignment PIN_F15 -to LED[2]
+set_location_assignment PIN_D16 -to LED[3]
+
+# I/O standard
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+
+# Unused pins
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED"
+
+# Timing / optimization
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
+set_global_assignment -name OPTIMIZATION_MODE "HIGH PERFORMANCE EFFORT"

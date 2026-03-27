@@ -1,0 +1,33 @@
+# Quartus generated files
+/quartus/db/
+/quartus/incremental_db/
+/quartus/*.sof
+/quartus/*.done
+/quartus/*.jdi
+/quartus/*.pin
+/quartus/*.sld
+/quartus/*.smsg
+/quartus/*.rpt
+/quartus/*.summary
+
+# Top-level generated reports
+/*.flow.rpt
+/*.map.rpt
+/*.map.summary
+
+# Simulation outputs
+/sim/**/*.vcd
+/sim/**/*.vvp
+/sim/**/*.fst
+/sim/**/*.log
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Editor and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
